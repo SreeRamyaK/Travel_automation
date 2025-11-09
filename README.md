@@ -66,3 +66,11 @@ travel-automation/
 │     └─ FlightsTest.java
 └─ src/main/resources/
    └─ config.properties
+
+## 💻 Run the Tests
+
+### ▶️ Run All Tests
+To execute all TestNG test cases in the framework, run the following command:
+```bash
+mvn clean test
+
