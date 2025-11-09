@@ -45,27 +45,24 @@ It automates the process of searching for flights on a travel website, extracts 
 
 ## 🧱 Project Structure
 
+```bash
 travel-automation/
 ├─ pom.xml
 ├─ testng.xml
 ├─ src/
-│ ├─ main/java/com/example/framework/
-│ │ ├─ config/ConfigManager.java
-│ │ ├─ driver/DriverFactory.java
-│ │ ├─ pages/
-│ │ │ ├─ BasePage.java
-│ │ │ ├─ HomePage.java
-│ │ │ ├─ FlightsPage.java
-│ │ │ └─ SearchResultsPage.java
-│ │ └─ utils/CalendarUtils.java
-│ └─ test/java/com/example/tests/
-│ └─ FlightsTest.java
-└─ src/main/resources/config.properties
-
-### 💻 Run the Tests
-
-▶️ Run All Tests
-mvn clean test
-
-▶️ Run a Specific Test Class
-mvn -Dtest=com.example.tests.FlightsTest test
+│  ├─ main/java/com/example/framework/
+│  │  ├─ config/
+│  │  │  └─ ConfigManager.java
+│  │  ├─ driver/
+│  │  │  └─ DriverFactory.java
+│  │  ├─ pages/
+│  │  │  ├─ BasePage.java
+│  │  │  ├─ HomePage.java
+│  │  │  ├─ FlightsPage.java
+│  │  │  └─ SearchResultsPage.java
+│  │  └─ utils/
+│  │     └─ CalendarUtils.java
+│  └─ test/java/com/example/tests/
+│     └─ FlightsTest.java
+└─ src/main/resources/
+   └─ config.properties
